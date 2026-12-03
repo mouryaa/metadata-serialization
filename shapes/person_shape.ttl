@@ -30,3 +30,6 @@ ex:CustomerShape
         sh:maxCount 1 ;
         sh:pattern "^[^@]+@[^@]+\\.[^@]+$" ;
     ] .
+
+
+In my current role, I lead the firm's AI-Ready Data Strategy and built the context graph layer that grounds LLM responses in enterprise data, working hands-on with engineering and AI teams on POCs that improved response accuracy by 22%. Before JPMC, I spent three years at McKinsey in forward-deployed roles. One example: I embedded with a global mining client's operations teams to redesign their workflows and put predictive models into production, which drove more than $200M in annual value. I also built agentic AI POCs for McKinsey's internal GenAI platform. Taking an operational problem from discovery through a working build and into real adoption is the core of this role, and it's what I do best.
